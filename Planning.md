@@ -33,7 +33,7 @@ Alternatively interwoven, thus increasing the initial completion time for the si
 * High score server
 * User login for PB members
 * API for site services (like API for image hosting, to allow upload)
-* Munchkin game-tracker with all-time statistics overview featuring charts and records. See [seperate site](https://github.com/Polarbirds/Polarbirds.com/wiki/Muncher "Muncher")
+* Munchkin game-tracker with all-time statistics overview featuring charts and records. See [Muncher](https://github.com/Polarbirds/Polarbirds.com/wiki/Muncher "Muncher")
 
 
 ## Design goals
