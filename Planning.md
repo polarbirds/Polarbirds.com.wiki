@@ -60,6 +60,9 @@ Alternatively interwoven, thus increasing the initial completion time for the si
 ## Server setup
 *Selection of server software etc.*
 
+* Apache
+* MySQL
+* PHP (old version)
 
 
 ## Task assingment (optional)
