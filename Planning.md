@@ -65,5 +65,5 @@ Alternatively interwoven, thus increasing the initial completion time for the si
 * PHP (old version)
 
 
-## Task assingment (optional)
+## Task assignment (optional)
 *Assigning specific tasks to the developers*
