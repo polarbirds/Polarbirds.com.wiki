@@ -13,7 +13,7 @@
 **What** should this page offer?
 >*Answer that here*
 
-*Optionally* What should this page **not** offer=
+*Optionally* What should this page **not** offer?
 >*Answer that here*
 
 
