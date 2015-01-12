@@ -62,7 +62,9 @@ Alternatively interwoven, thus increasing the initial completion time for the si
 *Server side framework etc.*
 
 ### Front-end
-*Javascript framework etc.*
+
+* [Showdown for Markdown](https://github.com/showdownjs/showdown "showdown")
+* [AngularJS]("https://angularjs.org/"). Tutorial [codeschool]("http://campus.codeschool.com/courses/shaping-up-with-angular-js/intro").
 
 
 
