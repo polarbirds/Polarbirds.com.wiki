@@ -5,7 +5,7 @@
 ## Who, why and what
 
 **Who** is this site intended for?
->The front end is intended for the public. Viewing images, highscores, software, reading information, Muncher. 
+>The front end is intended for the public. Viewing images, highscores, software, reading information, Muncher.  
 Uploading, updating and creating content is reserved for members of Polarbirds.
 
 **Why** should this site be used?
