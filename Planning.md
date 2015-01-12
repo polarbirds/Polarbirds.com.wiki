@@ -61,7 +61,7 @@ Alternatively interwoven, thus increasing the initial completion time for the si
 ### Back-end
 *Server side framework etc.*
 
-### Front end
+### Front-end
 *Javascript framework etc.*
 
 
