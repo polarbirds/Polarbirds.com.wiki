@@ -1,11 +1,11 @@
-    This page will provide a overview of the planning documents developed.
+    This page will provide an overview of the planning documents developed.
 
 
 
 ## Who, why and what
 
 **Who** is this site intended for?
->The front-end is intended for the public. Viewing images, highscores, software, reading information, Muncher.  
+>The front-end is intended for the public. Viewing images, high-scores, software, reading information, Muncher.  
 Uploading, updating and creating content is reserved for members of Polarbirds.
 
 **Why** should this site be used?
@@ -33,7 +33,7 @@ By the public: Content and information of public interest may be shared here. [[
 * feature1
 * feature2
 
-This page might be split into sub projects, like image hosting, highscore hosting etc.
+This page might be split into sub-projects, like hosting for images and high-scores.
 These may be completed after the main web site structure and implementation has been completed.
 Alternatively interwoven, thus increasing the initial completion time for the site.
 
@@ -42,7 +42,7 @@ Alternatively interwoven, thus increasing the initial completion time for the si
 * High score server
 * User login for PB members
 * API for site services (like API for image hosting, to allow upload)
-* [Munchkin game-tracker](https://github.com/Polarbirds/Polarbirds.com/wiki/Muncher "Muncher") with all-time statistics overview featuring charts and records.
+* [Munchkin game-tracker](https://github.com/Polarbirds/Polarbirds.com/wiki/Muncher "Muncher") with all-time statistics overview featuring charts and high-scores.
 
 
 ## Design goals
