@@ -68,6 +68,7 @@ Alternatively interwoven, thus increasing the initial completion time for the si
 
 ## Server setup
 *Selection of server software etc.*
+RedHat Enterprise Linux (? Needs verification)
 
 * Apache
 * MySQL
