@@ -64,7 +64,7 @@ Alternatively interwoven, thus increasing the initial completion time for the si
 ### Front-end
 
 * [Showdown for Markdown](https://github.com/showdownjs/showdown "showdown")
-* [AngularJS]("https://angularjs.org/"). Tutorial [codeschool]("http://campus.codeschool.com/courses/shaping-up-with-angular-js/intro").
+* [AngularJS]("https://angularjs.org/"). Tutorial on [codeschool]("http://campus.codeschool.com/courses/shaping-up-with-angular-js/intro").
 
 
 
