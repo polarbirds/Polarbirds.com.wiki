@@ -5,11 +5,11 @@
 ## Who, why and what
 
 **Who** is this site intended for?
->The front end is intended for the public. Viewing images, highscores, software, reading information, Muncher.  
+>The front-end is intended for the public. Viewing images, highscores, software, reading information, Muncher.  
 Uploading, updating and creating content is reserved for members of Polarbirds.
 
 **Why** should this site be used?
->By PB devs: It simplifies sharing by having complete control over the back end.  
+>By PB devs: It simplifies sharing by having complete control over the back-end.  
 By the public: Content and information of public interest may be shared here. [[Muncher|Muncher]] could be used by the public to track board game stats and progress. The site should be reliable, fast and offer a good user experience.
 
 **What** should this site offer?
@@ -22,7 +22,7 @@ By the public: Content and information of public interest may be shared here. [[
 
 *Optionally* What should this site **not** offer?
 > 
-* Illegal content. This means content that conflict with copy rights and law
+* Illegal content; Content which infringes copyright and/or law.
 * Mature content (pr0n etc.). No, I don't want to see pictures of tronds in his underwear.
 
 
@@ -58,7 +58,7 @@ Alternatively interwoven, thus increasing the initial completion time for the si
 
 ## Framework selection
 
-### Back end
+### Back-end
 *Server side framework etc.*
 
 ### Front end
