@@ -69,12 +69,11 @@ Alternatively interwoven, thus increasing the initial completion time for the si
 
 
 ## Server setup
-*Selection of server software etc.*
-RedHat Enterprise Linux (? Needs verification)
+Oracle Linux 6u6 (RHEL-like)
 
-* Apache
+* Apache 2.2.29
 * MySQL
-* PHP (old version)
+* PHP 5.6.4
 
 
 ## Task assignment (optional)
