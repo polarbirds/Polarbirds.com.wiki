@@ -3,6 +3,16 @@ A stat-tracker for use with any game.
 
 ## Phase 1
 Create a way to store stats and display them in fancy ways.
+Game-definitions are stored as "formulas". These formulas consist of stats.
+Stats are basically just numbers with a low and high cap, and a set increment-value.
+Game-matches consist of one of these formulas. So when we create the web-app, we know what stats to show the players.
+
+### Features
+Display-pages(pages where the user views information regarding for example a profile or game):
+playerprofile
+game (match)
+formula
+
 
 ## Phase 2
 Create a (web)app where you can host and join games. When a game is finished the data from the match is automagically added to the database.
