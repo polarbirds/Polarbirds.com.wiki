@@ -9,9 +9,9 @@ Game-matches consist of one of these formulas. So when we create the web-app, we
 
 ### Features
 Display-pages(pages where the user views information regarding for example a profile or game):
-playerprofile
-game (match)
-formula
++playerprofile
++game (match)
++formula
 
 
 ## Phase 2
