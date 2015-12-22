@@ -25,12 +25,12 @@ Logos/images/buttonpics needed:
 + Logo for cruncher
 + Header for web-page
 + Logos for buttons:
-++ gamelist
-++ playerlist
-++ formulalist
-++ new game
-++ new formula
-++ new player / register
+    + gamelist
+    + playerlist
+    + formulalist
+    + new game
+    + new formula
+    + new player / register
 
 ## Phase 2
 Create a (web)app where you can host and join games. When a game is finished the data from the match is automagically added to the database.
