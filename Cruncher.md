@@ -8,11 +8,29 @@ Stats are basically just numbers with a low and high cap, and a set increment-va
 Game-matches consist of one of these formulas. So when we create the web-app, we know what stats to show the players.
 
 ### Features
-Display-pages(pages where the user views information regarding for example a profile or game):
-+ playerprofile
-+ game (match)
-+ formula
+Data pages(pages where the user views information regarding for example a profile or game):
++ playerprofile (page where the profile of a single player is listed)
++ playerlist (page where all players are listed)
++ game (a page for showing stats of a single game)
++ gamelist (a page for showing list of all games ever to happen)
++ formula (a page for showing a single formula)
++ formulalist (a page for showing list of all available formulas)
 
+Data-entry pages(pages where the user enters data that is put in the database):
++ New player
++ New game
++ New formula (new stat)
+
+Logos/images/buttonpics needed:
++ Logo for cruncher
++ Header for web-page
++ Logos for buttons:
+++ gamelist
+++ playerlist
+++ formulalist
+++ new game
+++ new formula
+++ new player / register
 
 ## Phase 2
 Create a (web)app where you can host and join games. When a game is finished the data from the match is automagically added to the database.
